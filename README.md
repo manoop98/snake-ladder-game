@@ -1,2 +1,23 @@
-# snake-ladder-game
-A modern, interactive Snake &amp; Ladder game built using pure HTML, CSS, and JavaScript. Features smooth animations, dice roll effects, multi-player support (2–4 players), snakes &amp; ladders logic, and a clean responsive UI. Packaged with an Nginx Dockerfile for easy deployment on AWS, Docker, or any cloud platform.
+# 🐍 Snake & Ladder – Classic Board Game (Web Version)
+
+A modern, fully interactive **Snake and Ladder Game** created using **HTML, CSS, and JavaScript**.  
+Designed with animations, dice rolling, multi-player support (2–4 players), and full accessibility features.
+
+Hosted with **Nginx Docker container**.
+
+---
+
+## 🚀 Features
+
+- 🎲 Dice Roll Animation  
+- 👥 Supports 2–4 Players  
+- 🐍 Snakes and 🪜 Ladders with interactive movement  
+- 🎨 Modern UI with gradients & shadow effects  
+- 💬 Turn indicators & messages  
+- ♿ Accessibility friendly (ARIA support)
+
+---
+
+## 📁 Project Structure
+
+
