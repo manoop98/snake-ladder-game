@@ -20,4 +20,7 @@ Hosted with **Nginx Docker container**.
 
 ## 📁 Project Structure
 
-
+snake-ladder-game/
+│
+├── Dockerfile
+├── index.html
